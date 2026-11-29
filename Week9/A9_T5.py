@@ -1,4 +1,5 @@
 
+
 def collectValue(Color):
     Feed = input("Insert {}: ".format(Color))
 
