@@ -1,5 +1,3 @@
-
-
 def main():
     print("Program starting.")
     Total = 0
