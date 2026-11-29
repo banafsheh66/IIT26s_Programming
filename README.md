@@ -26,3 +26,7 @@ https://github.com/banafsheh66/Python_programming_W6_6
 ## w7_4 w7_5
 https://github.com/banafsheh66/Python_programming_W7_4
 https://github.com/banafsheh66/Python_programming_W7_5
+# Week8
+## w8_5 W8_6
+https://github.com/banafsheh66/Python_programming_W8_5
+https://github.com/banafsheh66/Python_programming_W8_6
