@@ -1,8 +1,4 @@
-########################################################
-# Task A9_T6
-# Developer First_name Last_name
-# Date 2026-11-29
-########################################################
+
 
 def saveLines(Lines):
     Filename = input("Insert filename: ")
